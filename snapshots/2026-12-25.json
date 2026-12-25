@@ -1,0 +1,126 @@
+{
+  "snapshot_started_utc": "2026-12-25T03:27:48+00:00",
+  "gateway": "http://10.29.234.90:8890/",
+  "method": "unauthenticated read-only GET; no engine inference calls",
+  "observations": {
+    "/api/stats": {
+      "status": 200,
+      "json": {
+        "ts": 1798169267.6050637,
+        "nodes": [
+          {
+            "ts": 1798169267.6708515,
+            "host": "spark-b829",
+            "role": "head",
+            "ok": true,
+            "stale": false,
+            "mem_total": 123.7855224609375,
+            "mem_avail": 13.57293701171875,
+            "mem_used": 110.21,
+            "gpu_used": 86.3896484375,
+            "gpu_util": 0.0,
+            "temp": 53.0,
+            "power": 9.03,
+            "load1": 2.03,
+            "load5": 1.71,
+            "disk_used": 2269.8,
+            "disk_total": 3755.0,
+            "uptime_s": 177751.42,
+            "containers": [
+              "dsv41-head|Up 20 hours (healthy)"
+            ]
+          },
+          {
+            "ts": 1798169267.705792,
+            "host": "spark-9b70",
+            "role": "worker",
+            "ok": true,
+            "stale": false,
+            "mem_total": 123.7855224609375,
+            "mem_avail": 14.152587890625,
+            "mem_used": 109.63,
+            "gpu_used": 86.4091796875,
+            "gpu_util": 0.0,
+            "temp": 52.0,
+            "power": 10.74,
+            "load1": 2.09,
+            "load5": 1.66,
+            "disk_used": 2536.1,
+            "disk_total": 3755.0,
+            "uptime_s": 94397.87,
+            "containers": [
+              "dsv41-worker|Up 20 hours (healthy)"
+            ]
+          },
+          {
+            "ts": 1798169267.6480417,
+            "host": "spark-43e8",
+            "role": "worker",
+            "ok": true,
+            "stale": false,
+            "mem_total": 123.7855224609375,
+            "mem_avail": 15.28582763671875,
+            "mem_used": 108.5,
+            "gpu_used": 86.4150390625,
+            "gpu_util": 0.0,
+            "temp": 53.0,
+            "power": 10.19,
+            "load1": 1.78,
+            "load5": 1.83,
+            "disk_used": 2493.4,
+            "disk_total": 3755.0,
+            "uptime_s": 142362.4,
+            "containers": [
+              "dsv41-worker|Up 20 hours (healthy)"
+            ]
+          },
+          {
+            "ts": 1798169267.6964853,
+            "host": "spark-b010",
+            "role": "worker",
+            "ok": true,
+            "stale": false,
+            "mem_total": 123.7855224609375,
+            "mem_avail": 17.6221923828125,
+            "mem_used": 106.16,
+            "gpu_used": 86.3955078125,
+            "gpu_util": 0.0,
+            "temp": 54.0,
+            "power": 10.8,
+            "load1": 6.71,
+            "load5": 3.28,
+            "disk_used": 2250.4,
+            "disk_total": 3755.0,
+            "uptime_s": 73238.42,
+            "containers": [
+              "dsv41-worker|Up 20 hours (healthy)"
+            ]
+          }
+        ],
+        "engine": {
+          "healthy": true,
+          "running": 0.0,
+          "queued": 0.0,
+          "token_usage": 0.0,
+          "gen_throughput": 21.7485684574192,
+          "cache_hit_rate": 0.0,
+          "model": "deepseek-v4.1-flash",
+          "max_total_tokens": 1999872,
+          "output_tps": null,
+          "output_window_s": null,
+          "window_s": null
+        }
+      }
+    },
+    "/": {
+      "route": "/",
+      "status": 200,
+      "html_bytes": 11206
+    },
+    "/health": {
+      "route": "/health",
+      "status": 200
+    }
+  },
+  "snapshot_finished_utc": "2026-12-25T03:27:48+00:00"
+}
